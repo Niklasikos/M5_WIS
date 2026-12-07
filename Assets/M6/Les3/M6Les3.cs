@@ -18,5 +18,6 @@ public class M6Les3 : MonoBehaviour
 
         velocity += acc * Time.deltaTime;
         rocket.position += velocity * Time.deltaTime;
+        rocket.transform.rotation = Quaternion.LookRotation(Vector3.forward, velocity);
     }
 }
